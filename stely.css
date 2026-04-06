@@ -1,0 +1,80 @@
+  * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+ol,
+ul {
+  list-style: none;
+}
+
+a,
+p {
+  text-decoration: none;
+}
+
+  
+  body{
+    background-color: black;
+    border:3px solid green;
+  }
+
+  .hello{
+    background-color: black;
+    display: flex;
+    gap: 20px;
+    padding: 2px;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    text-align: center;
+    h1{
+      color: gainsboro;
+      font-size: 35px;
+    }
+    p{
+            color: gainsboro;
+      font-size: 20px;
+    }
+  }
+
+  .had{
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 10px;
+    border:  3px solid blue;
+  }
+
+  form{
+    flex-wrap: wrap;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    input{
+      padding: 15px 35px;
+      border-radius: 20px;
+      align-items: start;
+      display: flex;
+      gap: 10px;
+    }
+    button{
+      padding: 10px 20px;
+      border-radius: 10px;
+      align-items: start;
+      background-color: blueviolet;
+    }
+  }
+
+  .he{
+    padding: 10px;
+    align-items: center;
+  }
+
+
+
+/* newbot
+
+IT_academy
+
+it_bot */
